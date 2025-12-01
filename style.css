@@ -1,0 +1,101 @@
+/* Global */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f1f3ff;
+    margin: 0;
+}
+
+.container {
+    width: 70%;
+    margin: 40px auto;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    margin: 40px 0;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* Titles */
+h1 {
+    font-size: 36px;
+    color: #16a085;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #16a085;
+    margin-bottom: 18px;
+}
+
+/* Text */
+p {
+    font-size: 18px;
+    color: #2d3748;
+    line-height: 1.7;
+}
+
+/* Avatar */
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #16a085;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.button-group {
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #0e1a2b;
+    padding: 14px 28px;
+    margin: 10px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    opacity: 0.9;
+}
+
+/* Colors */
+.linkedin { background: #0A66C2; }
+.instagram { background: #111; }
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        width: 90%;
+    }
+    h1 { font-size: 30px; }
+    h2 { font-size: 24px; }
+    .avatar {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 600px) {
+    .btn {
+        width: 90%;
+        justify-content: center;
+    }
+}
+
+
